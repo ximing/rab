@@ -48,7 +48,7 @@
     "tsconfig": "workspace:*",
     "tsx": "^4.23.12",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "ws": "^8.21.3"
+    "ws": "^8.23.0"
   },
   "files": [
     "lib/**/*",
