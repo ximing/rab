@@ -7,7 +7,11 @@
 [![license](https://img.shields.io/npm/l/@rabjs/react)](./LICENSE)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/@rabjs/react?label=gzip%20size)](https://bundlephobia.com/package/@rabjs/react)
 
-> A reactive state architecture where humans and AI agents operate on the same observable state surface.
+RAB lets React components, tests and AI agents inspect the same Service instance. A component subscribes to the fields it reads. An agent can inspect the active filter to explain why a saved item is missing from a list.
+
+**[Try the counter](https://ximing.github.io/rab/#/guides/demos)** · [Inspect a Service](https://ximing.github.io/rab/#/guides/devtools) · [How Aimo checks a filtered list (中文)](https://ximing.ren/works/rab/)
+
+Click **+1** once, then look at the code below the example. Follow `increment()` to the change in `count` and back to the component that reads it.
 
 ![rab demo: an agent mutates Service state via Web MCP while the React UI updates in sync](docs/assets/rab-demo.gif)
 

@@ -7,7 +7,11 @@
 [![license](https://img.shields.io/npm/l/@rabjs/react)](./LICENSE)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/@rabjs/react?label=gzip%20size)](https://bundlephobia.com/package/@rabjs/react)
 
-> 一种响应式状态架构，让人类与 AI 代理基于同一可观察状态表面协作。
+RAB 让 React 组件、测试和 AI 助手读取同一个 Service 实例。组件只订阅自己用到的字段。刚保存的笔记没出现在列表里，助手也能查看当前筛选条件，查清这条笔记为什么没显示。
+
+**[试试计数器](https://ximing.github.io/rab/#/guides/demos)** · [用开发者工具查看 Service](https://ximing.github.io/rab/#/guides/devtools) · [Aimo 的列表验收案例](https://ximing.ren/works/rab/)
+
+点一次「+1」，再看示例下方的代码。从按钮的 `increment()` 调用找到被修改的 `count`，再看看哪个组件读取了它。
 
 ![rab 演示：代理通过 Web MCP 修改 Service 状态，React UI 同步更新](docs/assets/rab-demo.gif)
 
